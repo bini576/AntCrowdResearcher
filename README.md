@@ -1,6 +1,6 @@
 # AntCrowd Researcher Mobile Companion (Expo / React Native)
 
-Companion mobile client for the **AntCrowd** cybersecurity platform ([bini576/antcrowd101](https://github.com/bini576/antcrowd101)), built with **Expo Router**, **TypeScript**, and **Expo SecureStore**.
+Companion mobile client for the **AntCrowd** cybersecurity platform ([bini576/antcrowd101](https://github.com/bini576/antcrowd101) • Live Web App: [antcrowd.vercel.app](https://antcrowd.vercel.app)), built with **Expo Router**, **TypeScript**, and **Expo SecureStore**.
 
 ## Features
 
@@ -21,3 +21,11 @@ Run TypeScript check:
 ```bash
 npx tsc --noEmit
 ```
+
+## Contributors & Development Team
+
+Built equally as a collaborative team project and Capstone Graduation Project at **Bahir Dar University**, Faculty of Computing, Department of Cyber Security:
+
+- **Biniyam Ademasu Afework** ([@bini576](https://github.com/bini576)) — Co-Creator & Full-Stack / Mobile Engineer
+- **Zulkifl Seid** ([@zulkifl-seid](https://github.com/zulkifl-seid)) — Co-Creator & Full-Stack / Mobile Engineer
+- **Abela Alemu** ([@Abela8767](https://github.com/Abela8767)) — Co-Creator & Full-Stack / Mobile Engineer
